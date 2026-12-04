@@ -77,7 +77,7 @@ MIT License. Designed for Hermes Agent Ecosystem.
 
 # 🛡️ Hermes Agent 15-Day Rolling Differential Backup & Restore Table
 
-> **最後同步時間 (Last Synced)**：`2026-12-04 03:00:33` (CST / UTC+8)
+> **最後同步時間 (Last Synced)**：`2026-12-05 03:00:33` (CST / UTC+8)
 > **保留政策 (Retention)**：嚴格保留最近 **15 天** 差異備份，過期自動輪轉清理。
 > **備份內容**：Hermes Core（狀態資料庫、設定檔、Skills、Memories、LINE Tunnel 守護架構）與全工作區 24H 差異異動。
 
@@ -87,6 +87,7 @@ MIT License. Designed for Hermes Agent Ecosystem.
 
 | 備份日期 | 備份編號 (Backup ID) | 類型 | 封裝大小 | 差異變更數 | SHA-256 (首12碼) | 一鍵還原指令 (Quick Restore Command) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **2026-12-05** | `hermes_diff_20261205_030011` | `DIFFERENTIAL` | 573.81 MB | 0 個檔案 | `d086f07228c7...` | `bash scripts/restore_diff.sh hermes_diff_20261205_030011` |
 | **2026-12-04** | `hermes_diff_20261204_030011` | `DIFFERENTIAL` | 573.35 MB | 1 個檔案 | `b3d203f64ba3...` | `bash scripts/restore_diff.sh hermes_diff_20261204_030011` |
 | **2026-12-03** | `hermes_diff_20261203_030022` | `DIFFERENTIAL` | 571.71 MB | 48 個檔案 | `92cd99ccff76...` | `bash scripts/restore_diff.sh hermes_diff_20261203_030022` |
 | **2026-12-02** | `hermes_diff_20261202_030021` | `DIFFERENTIAL` | 555.07 MB | 3 個檔案 | `af4a8a9f1088...` | `bash scripts/restore_diff.sh hermes_diff_20261202_030021` |
@@ -101,7 +102,6 @@ MIT License. Designed for Hermes Agent Ecosystem.
 | **2026-11-23** | `hermes_diff_20261123_030051` | `DIFFERENTIAL` | 529.38 MB | 7 個檔案 | `2cfbb8becdd3...` | `bash scripts/restore_diff.sh hermes_diff_20261123_030051` |
 | **2026-11-22** | `hermes_diff_20261122_030050` | `DIFFERENTIAL` | 518.53 MB | 12 個檔案 | `aaf9eb984552...` | `bash scripts/restore_diff.sh hermes_diff_20261122_030050` |
 | **2026-11-21** | `hermes_diff_20261121_030050` | `DIFFERENTIAL` | 510.13 MB | 100 個檔案 | `e4034b604a20...` | `bash scripts/restore_diff.sh hermes_diff_20261121_030050` |
-| **2026-11-20** | `hermes_diff_20261120_030019` | `DIFFERENTIAL` | 424.15 MB | 78 個檔案 | `c87e2ddccb56...` | `bash scripts/restore_diff.sh hermes_diff_20261120_030019` |
 
 ---
 
@@ -110,7 +110,7 @@ MIT License. Designed for Hermes Agent Ecosystem.
 ### 1. 還原指定某一天的差異快照
 在終端機執行對應日期的還原指令：
 ```bash
-bash /Users/howard/Desktop/HermesAgent/PortFilio/Hermes-Backup/scripts/restore_diff.sh hermes_diff_20261204_030011
+bash /Users/howard/Desktop/HermesAgent/PortFilio/Hermes-Backup/scripts/restore_diff.sh hermes_diff_20261205_030011
 ```
 
 ### 2. 一鍵還原至最新快照 (Default Latest)
