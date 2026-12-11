@@ -1,6 +1,6 @@
 # 🛡️ Hermes Agent 15-Day Rolling Differential Backup & Restore Table
 
-> **最後同步時間 (Last Synced)**：`2026-12-11 03:00:56` (CST / UTC+8)
+> **最後同步時間 (Last Synced)**：`2026-12-12 03:00:30` (CST / UTC+8)
 > **保留政策 (Retention)**：嚴格保留最近 **15 天** 差異備份，過期自動輪轉清理。
 > **備份內容**：Hermes Core（狀態資料庫、設定檔、Skills、Memories、LINE Tunnel 守護架構）與全工作區 24H 差異異動。
 
@@ -10,6 +10,7 @@
 
 | 備份日期 | 備份編號 (Backup ID) | 類型 | 封裝大小 | 差異變更數 | SHA-256 (首12碼) | 一鍵還原指令 (Quick Restore Command) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **2026-12-12** | `hermes_diff_20261212_030003` | `DIFFERENTIAL` | 664.58 MB | 0 個檔案 | `41c119d98dc6...` | `bash scripts/restore_diff.sh hermes_diff_20261212_030003` |
 | **2026-12-11** | `hermes_diff_20261211_030029` | `DIFFERENTIAL` | 655.47 MB | 0 個檔案 | `6077ea82a842...` | `bash scripts/restore_diff.sh hermes_diff_20261211_030029` |
 | **2026-12-10** | `hermes_diff_20261210_030029` | `DIFFERENTIAL` | 653.38 MB | 0 個檔案 | `834e21d29ab4...` | `bash scripts/restore_diff.sh hermes_diff_20261210_030029` |
 | **2026-12-09** | `hermes_diff_20261209_030029` | `DIFFERENTIAL` | 623.31 MB | 6 個檔案 | `22f51accdecd...` | `bash scripts/restore_diff.sh hermes_diff_20261209_030029` |
@@ -24,7 +25,6 @@
 | **2026-11-30** | `hermes_diff_20261130_030020` | `DIFFERENTIAL` | 542.58 MB | 2 個檔案 | `bc2c43dc3aca...` | `bash scripts/restore_diff.sh hermes_diff_20261130_030020` |
 | **2026-11-29** | `hermes_diff_20261129_030058` | `DIFFERENTIAL` | 541.31 MB | 0 個檔案 | `115a49d08e0b...` | `bash scripts/restore_diff.sh hermes_diff_20261129_030058` |
 | **2026-11-28** | `hermes_diff_20261128_030058` | `DIFFERENTIAL` | 541.58 MB | 0 個檔案 | `bfd50595fd3a...` | `bash scripts/restore_diff.sh hermes_diff_20261128_030058` |
-| **2026-11-27** | `hermes_diff_20261127_030057` | `DIFFERENTIAL` | 541.50 MB | 0 個檔案 | `aab4ee1b9cd9...` | `bash scripts/restore_diff.sh hermes_diff_20261127_030057` |
 
 ---
 
@@ -33,7 +33,7 @@
 ### 1. 還原指定某一天的差異快照
 在終端機執行對應日期的還原指令：
 ```bash
-bash /Users/howard/Desktop/HermesAgent/PortFilio/Hermes-Backup/scripts/restore_diff.sh hermes_diff_20261211_030029
+bash /Users/howard/Desktop/HermesAgent/PortFilio/Hermes-Backup/scripts/restore_diff.sh hermes_diff_20261212_030003
 ```
 
 ### 2. 一鍵還原至最新快照 (Default Latest)
